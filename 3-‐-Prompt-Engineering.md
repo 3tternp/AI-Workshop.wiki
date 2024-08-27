@@ -26,12 +26,14 @@ Example of a Simple Prompt:
 
       Prompt: "The sky is"
       Output: "blue."
+
 Using OpenAI Playground:
 
 Roles in Prompts: When using chat models like gpt-3.5-turbo or gpt-4, you can structure prompts using three roles:
 System: Sets the overall behavior of the assistant (optional).
 User: Directly prompts the model.
 Assistant: Defines desired behavior examples (optional).
+
 Improving Prompts:
 
       Enhanced Prompt: "Complete the sentence: The sky is"
@@ -95,6 +97,7 @@ Leverage Few-Shot Prompts: Provide a few examples of the desired output to guide
     "3. Malware encrypts company files // Ransomware"
     "4. An attack overwhelms the network with traffic //"
     Output: "Distributed Denial of Service (DDoS) attack"
+
 Use Comparisons: Ask for comparisons to understand differences or similarities.
 
    Example:
@@ -188,6 +191,7 @@ Code Generation
             ip_address = '192.168.1.1'
             open_ports = scan_ports(ip_address)
             print(f"Open ports on {ip_address}: {open_ports}")`
+
 Reasoning
 
    Task: Solve reasoning problems related to cybersecurity scenarios.
@@ -224,6 +228,7 @@ Few-shot Prompting: Provide a few examples to guide the model's responses.
            A malicious link is sent via email to steal login credentials. //"
 
    Output: "Phishing"
+
 Chain-of-Thought Prompting: Break down the reasoning process into steps to improve the accuracy of complex tasks.
 
    Example:
