@@ -23,7 +23,8 @@ Common Form: CAPTCHAs are the most prevalent form of Reverse Turing Tests, invol
 Importance: Helps protect online services from automated abuse, such as spam, fake registrations, and other malicious activities.
 The Reverse Turing Test ensures that certain actions on the internet are performed by humans rather than automated systems, enhancing security and usability.
 
-Additional Reading
+## Additional Reading
+
 [AI vs Machine Learning vs Neural Network vs Deep Learning](https://www.ibm.com/think/topics/ai-vs-machine-learning-vs-deep-learning-vs-neural-networks)
 
 [What is ChatGPT Doing and Why Does it Work?](https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/)
@@ -44,7 +45,8 @@ https://arxiv.org/pdf/2205.01068.pdf
 
 https://arxiv.org/pdf/2210.01241.pdf
 
-Bonus
+## Bonus
+
 [Westworld — If you can't tell, does it matter?](https://www.youtube.com/watch?v=kaahx4hMxmw)
 
 [Reverse Turing Test Experiment with AIs](https://www.youtube.com/watch?v=MxTWLm9vT_o)
