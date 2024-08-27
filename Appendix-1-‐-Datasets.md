@@ -1,6 +1,5 @@
 
-**[Kaggle](https://www.kaggle.com/datasets)**
-
+[Kaggle](https://www.kaggle.com/datasets)
 Kaggle offers various datasets across multiple domains contributed by the community. It is an excellent resource for data science and machine learning projects.
 
 **[Hugging Face](https://huggingface.co/docs/datasets/en/index)**
