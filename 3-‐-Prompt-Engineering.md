@@ -60,13 +60,16 @@ Output Indicator: Clearly defines the expected output. Example: Using "sentiment
 
 Understanding the elements of a prompt is crucial for designing and optimizing them effectively. By considering the instruction, context, input data, and output indicators, you can develop more reliable use cases and harness the full potential of large language models. As you advance, continue to explore and refine your prompt design to achieve even better results.
 
-Prompt Engineering Tips and Tricks
-Be Clear and Specific: Clearly define the task or question. Avoid vague language.
+**Prompt Engineering Tips and Tricks**
 
-   Example:
-   Weak Prompt: "Tell me about cybersecurity."
-   Strong Prompt: "What are the key components of a comprehensive cybersecurity strategy for a mid-sized company?"
-Provide Context: Give the model enough context to understand the scenario.
+1. Be Clear and Specific: Clearly define the task or question. Avoid vague language.
+
+   `Example:`
+   `Weak Prompt: "Tell me about cybersecurity."`
+   `Strong Prompt: "What are the key components of a comprehensive cybersecurity strategy for a mid-sized company?"`
+`Provide Context: Give the model enough context to understand the scenario.`
+***
+
 
    Example:
    Weak Prompt: "Explain how to secure a network."
@@ -316,14 +319,14 @@ Program-Aided Language Models: Use programming logic to assist the language mode
 
   Prompt: "Write a Python script to detect anomalies in network traffic logs."
 
-  Output: import pandas as pd
-          def detect_anomalies(log_file):
-              logs = pd.read_csv(log_file)
-              anomalies = logs[logs['traffic'] > logs['traffic'].mean() + 3 * logs['traffic'].std()]
-              return anomalies
-          anomalies = detect_anomalies('network_logs.csv')
-          print(anomalies)
-ReAct (Reason + Act): Combine reasoning with actionable steps.
+ ` Output: import pandas as pd`
+          `def detect_anomalies(log_file):`
+              `logs = pd.read_csv(log_file)`
+              `anomalies = logs[logs['traffic'] > logs['traffic'].mean() + 3 * logs['traffic'].std()]`
+              `return anomalies`
+          `anomalies = detect_anomalies('network_logs.csv')`
+          `print(anomalies)`
+`ReAct (Reason + Act): Combine reasoning with actionable steps.`
 
   Example:
 
