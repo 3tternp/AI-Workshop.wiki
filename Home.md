@@ -3,7 +3,8 @@ Welcome to the AI-Workshop wiki!
 What is This Training About?
 This comprehensive course explores artificial intelligence in the cybersecurity sector, blending essential theoretical knowledge with hands-on practical applications. Aimed at cybersecurity professionals, IT managers, CISOs, and tech enthusiasts, this training is your gateway to leveraging AI for enhanced security protocols.
 
-About the Speaker:
+**About the Speaker:**
+
 [www.ensarseker.net](http://www.ensarseker.net/)
 ![image](https://github.com/user-attachments/assets/8f0ce3a3-14a1-4be2-aa1c-7c6e57693e71)
 
