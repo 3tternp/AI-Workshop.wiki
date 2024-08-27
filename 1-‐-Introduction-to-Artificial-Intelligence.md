@@ -9,7 +9,8 @@ Evaluation: The evaluator must decide which participant is the machine and which
 Passing Criteria: The machine passes the test if the evaluator cannot reliably identify it as a machine.
 The Turing Test has been a foundational concept in the philosophy of artificial intelligence and has sparked discussions about the nature of consciousness and intelligence.
 
-The Reverse Turing Test
+## The Reverse Turing Test
+
 The Reverse Turing Test is a concept where the roles of the human and the machine are reversed compared to the original Turing Test. In this scenario, it is the machine that is trying to determine if it is interacting with a human or another machine.
 
 One common application of the Reverse Turing Test is CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart), which is used on websites to verify that the user is indeed human and not a bot. CAPTCHAs present challenges that are generally easy for humans to solve but difficult for automated programs.
