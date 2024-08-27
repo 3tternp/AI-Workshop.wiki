@@ -41,7 +41,7 @@ This tool allows users to interact with OpenAI's language models by entering pro
 
 This platform is used to experiment with and fine-tune the parameters to get the desired output from the language models. Users can enter prompts, adjust the settings, and see how the model responds in real time.
 
-* ** gpt-3.5-turbo-16k:** This version has a context length of 16,000 tokens, allowing it to handle longer inputs and outputs than the standard versions.
+* **gpt-3.5-turbo-16k:** This version has a context length of 16,000 tokens, allowing it to handle longer inputs and outputs than the standard versions.
 * **gpt-3.5-turbo-16k-0613:** A variant of the 16k model, likely released or updated in June 2023. The numbers (0613) typically indicate the release date or version.
 *** gpt-3.5-turbo-1106:** This version was released or updated in November 2022. It has specific tweaks and improvements over previous versions.
 * **gpt-3.5-turbo-0613:** Another version was released or updated in June 2023. These updates may include improvements in performance, bug fixes, or new features.
