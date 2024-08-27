@@ -18,7 +18,7 @@ Simultaneously, from 2015 to October 2020, he contributed his expertise as a sen
 
 Ensar holds the prestigious positions of Vice President of Research and CISO at SOCRadar. His professional qualifications include eWPTX (eLearnSecurity Web Application Penetration Tester eXtreme), eCTHP (eLearnSecurity Certified Threat Hunting Professional), CRTP (Certified Red Team Professional), CCISO (Certified Chief Information Security Officer), CEH (Certified Ethical Hacker), CTIA (Certified Threat Intelligence Analyst), CND (Certified Network Defender), CSA (Certified SOC Analyst), DRP (Disaster Recovery Professional), CEI (Certified EC-Council Instructor), CES (Certified Encryption Specialist), CCSE (Certified Cloud Security Engineer) certifications. He is a prolific writer with over 150 published articles on cyber security, artificial intelligence, and blockchain, further establishing his authority in these fields.
 
-Module 1: Introduction to AI in Cybersecurity
+## Module 1: Introduction to AI in Cybersecurity
 Definitions and Fundamentals: Understand the foundational concepts of AI, focusing on how these technologies impact cybersecurity.
 Overview of Models: Learn about different large language models (LLMs), such as GPT and BERT, their functionalities, and their applications in security contexts.
 AI Security Landscape: Discuss the major challenges, threats, and the crucial role of AI in enhancing cybersecurity measures.
@@ -30,16 +30,16 @@ Incident Response: Utilize AI to respond more effectively to security breaches.
 Vulnerability Management: Implement AI tools to proactively identify and manage security vulnerabilities.
 Security Awareness: AI trains and prepares teams to recognize and respond to security threats.
 Executive Reporting: Use AI to streamline the creation of security reports and the handling of complex incidents like ransomware attacks.
-Module 3: Risk Assessment and Management in AI
+## Module 3: Risk Assessment and Management in AI
 Identifying Vulnerabilities: Techniques to pinpoint security weaknesses in AI systems.
 Risk Assessments: Conduct thorough risk assessments specific to AI technologies and prepare strategies to mitigate these risks.
 Threat Analysis: Deep dive into AI-centric threat intelligence to better predict and neutralize potential threats.
 Proactive Measures: Develop proactive security measures tailored for AI environments to reduce risks and enhance security.
-Module 4: Compliance and Regulatory Considerations
+## Module 4: Compliance and Regulatory Considerations
 Legal Frameworks: Understand the laws and regulations that impact AI in cybersecurity, including the EU Artificial Intelligence Act.
 Navigating Compliance: Learn about compliance requirements, data privacy issues, and ethical considerations in AI usage.
 Auditing and Reporting: Master the skills needed to audit AI systems and maintain compliance with various regulatory frameworks.
-Module 5: Offensive and Defensive AI in Cybersecurity
+## Module 5: Offensive and Defensive AI in Cybersecurity
 Traditional vs. AI-Powered Security: Compare and contrast traditional cybersecurity methods with AI-powered techniques.
 AI-Powered Detection and Response: Explore advanced AI mechanisms for threat detection and response.
 Pentesting AI Systems: Techniques for penetration testing designed explicitly for AI systems to identify and exploit vulnerabilities.
