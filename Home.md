@@ -5,8 +5,7 @@ This comprehensive course explores artificial intelligence in the cybersecurity 
 
 About the Speaker:
 [www.ensarseker.net](http://www.ensarseker.net/)
-
-image
+![image](https://github.com/user-attachments/assets/8f0ce3a3-14a1-4be2-aa1c-7c6e57693e71)
 
 Ensar Şeker, an accomplished professional in the field of Electrical and Computer Engineering (ECE), completed his undergraduate and graduate studies at New York Tech. He furthered his academic pursuits at TalTech for his Ph.D. in Information and Communication Technologies.
 
