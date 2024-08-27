@@ -4,19 +4,19 @@
 ![image](https://github.com/user-attachments/assets/029ea2fd-0b21-40bf-b27e-0abd0c1a1bee)
 
 
-[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
+## [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
 Description: Auto-GPT is an AI agent that leverages LLMs to autonomously achieve goals by breaking them into sub-tasks, using the internet and other tools in a loop.
 Relation to LLMs: Uses LLMs to understand and generate text to automate task completion.
-[BabyAGI](https://github.com/yoheinakajima/babyagi)
+## [BabyAGI](https://github.com/yoheinakajima/babyagi)
 Description: An AI-powered task management system that uses OpenAI and vector databases like Chroma or Weaviate to create, prioritize, and execute tasks.
 Relation to LLMs: Utilizes OpenAI's NLP capabilities to create and manage tasks based on objectives and results.
-[Aider](https://github.com/paul-gauthier/aider)
+## [Aider](https://github.com/paul-gauthier/aider)
 Description: A command-line tool that pairs with LLMs to help with coding tasks, directly editing code in local git repositories, and committing changes with meaningful messages.
 Relation to LLMs: Developers employ LLMs to assist in writing and modifying code, enhancing their productivity.
-[GPTEngineer](https://github.com/gpt-engineer-org/gpt-engineer)
+## [GPTEngineer](https://github.com/gpt-engineer-org/gpt-engineer)
 Description: An AI tool that builds software based on user specifications, asking for clarifications and constructing the desired product when needed.
 Relation to LLMs: Uses LLMs to interpret user instructions and generate the corresponding code or software components.
-[Open Interpreter](https://github.com/OpenInterpreter/01)
+## [Open Interpreter](https://github.com/OpenInterpreter/01)
 Description: An open-source language model computer that allows users to interact with and utilize LLMs for various tasks.
 Relation to LLMs: Provides a platform for using LLMs to interpret and execute commands or tasks specified by the user.
 ## OpenAI Playground
