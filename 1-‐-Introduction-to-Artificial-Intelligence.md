@@ -1,5 +1,4 @@
-Ensar Seker edited this page on Jun 4 · [2 revisions](https://github.com/ensarseker1/AI-Workshop/wiki/1-%E2%80%90-Introduction-to-Artificial-Intelligence/_history)
-The Turing Test
+## The Turing Test
 The Turing Test, proposed by British mathematician and computer scientist Alan Turing in 1950, is a measure of a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human. In the test, a human evaluator interacts with a machine and another human through a text-based interface, without knowing which is which. If the evaluator cannot reliably distinguish the machine from a human, the machine is said to have passed the test, demonstrating a form of artificial intelligence.
 
 Key points about the Turing Test:
